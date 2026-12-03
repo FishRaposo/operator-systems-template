@@ -188,3 +188,6 @@ See [docs/roadmap.md](docs/roadmap.md) for the full phased plan.
 - **Phase 1:** Add Alembic migration scaffold, Dockerfile for the app, structured request/response logging
 - **Phase 2:** Pre-commit hooks, test fixtures for database/Redis, Makefile help target
 - **Phase 3:** Template generation CLI or cookiecutter integration
+---
+
+Built by [Vinícius Raposo](https://fishraposo.github.io) — more work, and contact for fixed-price engagements.

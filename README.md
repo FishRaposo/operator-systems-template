@@ -77,40 +77,40 @@ graph TD
 | **Lint / Format** | ruff ≥ 0.1 | Fast Python linter + formatter (rules: E, W, F, I, C, B; line-length 88) |
 | **Type Checking** | pyright ≥ 1.1 | Static type analysis in basic mode |
 | **Testing** | pytest ≥ 7.0 | Standard test runner with verbose output |
-| **Shared Library** | [shared-core](../shared-core) | Config, database, redis, logging, and error modules shared across all repos |
+| **Shared Library** | shared-core | Config, database, redis, logging, and error modules shared across all repos |
 
 ## Local Setup
 
 ```bash
-# 1. Enter the project directory
+## 1. Enter the project directory
 cd operator-systems-template
 
-# 2. Create and activate a virtual environment
+## 2. Create and activate a virtual environment
 python -m venv .venv
 .venv\Scripts\activate        # Windows
-# source .venv/bin/activate   # Linux/macOS
+## source .venv/bin/activate   # Linux/macOS
 
-# 3. Copy environment variables
+## 3. Copy environment variables
 cp .env.example .env
 
-# 4. Start infrastructure containers
+## 4. Start infrastructure containers
 make docker-up
 
-# 5. Install dependencies (installs shared-core first)
+## 5. Install dependencies (installs shared-core first)
 make install
 
-# 6. Run the development server
+## 6. Run the development server
 make dev
-# → FastAPI at http://localhost:8000
-# → Health check at http://localhost:8000/health
+## → FastAPI at http://localhost:8000
+## → Health check at http://localhost:8000/health
 ```
 
 ## Demo
 
 ```bash
 make demo
-# Runs examples/run_demo.py — a skeleton placeholder that logs initialization.
-# Downstream projects replace this with project-specific demo workflows.
+## Runs examples/run_demo.py — a skeleton placeholder that logs initialization.
+## Downstream projects replace this with project-specific demo workflows.
 ```
 
 **Expected output:**

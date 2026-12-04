@@ -1,3 +1,8 @@
+> **Archived.** This repository is kept as a historical reference and is no longer maintained.
+> For current work, see the [portfolio](https://fishraposo.github.io).
+
+---
+
 # Operator Systems Template
 
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
